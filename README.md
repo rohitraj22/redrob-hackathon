@@ -36,7 +36,7 @@ python main.py
 ```
 - Runtime: ~10-15 seconds.
 
-## 🛠️ Setup & Installation
+## Setup & Installation
 
 ```bash
 # 1. Clone the repository
